@@ -1,3 +1,4 @@
+import SlowTrailsWidget from "./components/SlowTrailsWidget.jsx";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { Analytics } from "@vercel/analytics/react";
 import SlowTrailsIndia from "./SlowTrailsIndia.jsx";
